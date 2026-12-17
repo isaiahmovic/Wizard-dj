@@ -73,4 +73,4 @@
   android:text="A  ─────── CROSSFADER ───────  B" android:textColor="#FFFFFF" android:gravity="center"/>
  <SeekBar android:id="@+id/crossfader" android:layout_width="match_parent" android:layout_height="wrap_content"
   android:max="100" android:progress="50"/>
-</LinearLayout
+</LinearLayout>
