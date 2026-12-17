@@ -1,4 +1,4 @@
-package com.wizarddj.app;
+package com.wizard.dj.app;
 import android.app.*;
 import android.content.*;
 import android.graphics.*;
