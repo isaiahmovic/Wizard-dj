@@ -14,7 +14,11 @@ android {
     sourceSets {
         main {
             manifest.srcFile '../AndroidManfest.xml'
-            java.srcDirs = ['..']
+            java {
+                srcDirs = ['..']
+                exclude 'app/**'
+                exclude '.github/**'
+            }
         }
     }
 }
