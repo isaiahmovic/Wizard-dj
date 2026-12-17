@@ -13,7 +13,7 @@ android {
     }
     sourceSets {
         main {
-            manifest.srcFile '../AndroidManfest.xml'
+            manifest.srcFile '../AndroidManifest.xml'
             java {
                 srcDirs = ['..']
                 exclude 'app/**'
