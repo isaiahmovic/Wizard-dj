@@ -8,7 +8,7 @@
   android:textStyle="bold" android:gravity="center"/>
 
  <TextView android:id="@+id/waveform" android:layout_width="match_parent" android:layout_height="70dp"
-  android:text="▂▅▇▅▃▂▅▇█▇▅▃▂▅▇▅▂  |  ▂▅▇█▇▅▃▂▅▇▅▃▂"
+  android:text="WAVEFORM A|WAVEFORM B"
   android:textColor="#FF2E88" android:textSize="20sp" android:gravity="center"
   android:background="#151522"/>
 
